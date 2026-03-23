@@ -1,0 +1,8 @@
+{
+  "name": "Birthday Surprise",
+  "short_name": "Birthday",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#ff9a9e",
+  "theme_color": "#ff4d6d"
+}

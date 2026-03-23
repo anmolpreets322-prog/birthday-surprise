@@ -1,0 +1,46 @@
+body {
+  text-align: center;
+  font-family: Arial;
+  background: linear-gradient(to right, #ff9a9e, #fecfef);
+  color: #333;
+}
+
+.hidden {
+  display: none;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  border: none;
+  background: #ff4d6d;
+  color: white;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ff1e4d;
+}
+
+.cake {
+  font-size: 40px;
+  margin: 20px;
+  cursor: pointer;
+}
+
+/* 💖 Floating hearts */
+body::before {
+  content: "💖 💕 🌹 💖 🌹 💕";
+  position: fixed;
+  top: -50px;
+  width: 100%;
+  animation: fall 8s linear infinite;
+  font-size: 24px;
+}
+
+@keyframes fall {
+  0% { transform: translateY(-100px); }
+  100% { transform: translateY(100vh); }
+}

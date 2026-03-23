@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday ❤️</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+
+<body>
+
+<!-- 💝 Welcome Screen -->
+<div id="welcome">
+  <h1>Hey My Love 💖</h1>
+  <button onclick="startApp()">Tap to Begin Your Birthday Surprise 🎁</button>
+</div>
+
+<!-- 🎉 Main App -->
+<div id="main" class="hidden">
+
+  <h2>Happy Birthday ❤️</h2>
+
+  <!-- 🎂 Cake -->
+  <div class="cake" onclick="blowCandles()">
+    🎂 Tap to blow candles
+  </div>
+
+  <!-- 💌 Secret Message -->
+  <button onclick="showLetter()">Tap here for a secret message 💖</button>
+  <div id="letter" class="hidden">
+    <p>
+      You are the best thing in my life ❤️  
+      I’m so lucky to have you 💕  
+      Happy Birthday my jaan 💖
+    </p>
+  </div>
+
+  <!-- 🎬 Plan -->
+  <button onclick="showPlan()">Reveal the Plan ✨</button>
+  <div id="plan" class="hidden">
+    <p>🍽 Candlelight Dinner</p>
+    <p>🎥 Movie Night</p>
+    <p>💞 Just You & Me</p>
+  </div>
+
+  <!-- 🎵 Music -->
+  <button onclick="playMusic()">Play our song 🎶</button>
+  <audio id="music" src="sifat.mp3"></audio>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
